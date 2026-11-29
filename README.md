@@ -1,40 +1,52 @@
-# Charwe — Golden Hour
+# Charwe — Homeward, Village Centre
 
-A character profile website for Charwe, an original 2D character by **Kelsey Hozheri**, with a Zimbabwe savannah theme. Built using basic HTML, CSS and JavaScript. No framework, package installation or build command is needed.
+A character profile website featuring **Charwe**, an original 2D character by **Kelsey Hozheri**, standing directly in her illustrated Zimbabwe village. Built with basic HTML, CSS and JavaScript. No framework, package installation or build step is needed.
 
-## Open the website
+## Run the website
 
-Open `index.html` directly in a current web browser. You can also use VS Code Live Server, or run this optional command from the project folder:
+Open `index.html` in a current browser. Alternatively, use VS Code Live Server, or run this command from the project folder:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Then open `http://localhost:8000`. Keep the terminal running; press Ctrl+C to stop it.
 
 ## Where to edit
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | All page content: introduction, character, world, sketchbook and artist |
-| `StyleSheet1.css` | Colours, typography, landscape styling and responsive layouts |
-| `script.js` | Opens and closes the original artwork viewer |
-| `images/charwe-character-sheet.png` | User-supplied character sheet, converted from TIFF to PNG for browsers |
+| `index.html` | Header, village scene, feedback form, story, artwork and artist sections |
+| `StyleSheet1.css` | Colours, typography, layouts, mobile image crop and artwork viewer |
+| `script.js` | Browser-only feedback preview and optional artwork dialog |
+| `images/charwe-village-centre.png` | Chosen hero illustration, with Charwe integrated into the central village path |
+| `images/village-original.jpg` | Original village environment artwork |
+| `images/charwe-character-sheet.png` | Original character sheet, converted from TIFF for browser support |
 
-The page and navigation work without JavaScript. Without the artwork dialog enhancement, the artwork links open the original PNG directly. The viewer supports the close button, Escape, outside-click dismissal and restoring keyboard focus to the link that opened it.
+The hero uses the village-centre composition from the approved Homeward demo. Its heading, navigation, buttons and form are real HTML elements. Charwe is part of the scene image. On phones and tablets the heading sits above the illustration, and the crop keeps Charwe in focus. The full illustration is also available in the artwork viewer.
 
-## Artwork and appearance
+## Feedback form
 
-The character artwork and credit belong to Kelsey Hozheri. The site uses the supplied sheet, rather than the repository’s earlier images. CSS frames the colour drawing while keeping the complete original sheet available in the sketchbook. The savannah scenery uses decorative SVG shapes in the HTML, styled in the stylesheet.
+The form has an optional name, a required favourite detail, a required rating from 1 to 5, and written feedback between 10 and 800 characters. It rejects blank or whitespace-only feedback and shows a preview of the visitor’s answers. **This is a demo: nothing is sent or saved.** JavaScript is required for previews; without it, the button stays disabled and a note explains why. Visitor text is displayed using `textContent`, never interpreted as HTML.
 
-Google Fonts supplies DM Sans, DM Serif Display and Space Grotesk when online; system fonts are used when that service is unavailable. Edit the CSS variables near the top of `StyleSheet1.css` to change the palette.
+## Artwork viewer and accessibility
 
-The old `anm2055 final draft.html`, `Charwe description.html`, `Chipo description.html` and `about.html` entry paths lead to the relevant sections of the new home page. Earlier unused repository images are kept for reference.
+Artwork links work as ordinary image links without JavaScript. With dialog support, they open a viewer that supports the close button, Escape, outside-click dismissal, and returning focus to the link that opened it. The page includes labelled form controls, keyboard rating selection, visible focus states, a skip link and reduced-motion support.
 
-## Checks performed
+## Existing links
 
-- JavaScript syntax check with `node --check script.js`.
-- Local file links, section anchors and unique HTML/SVG IDs checked.
-- Browser review of desktop, phone and tablet layouts.
-- Artwork viewer opening, keyboard dismissal and focus return checked.
-- Legacy entry page redirects checked.
+The earlier entry pages still lead to this home page. Existing `#character`, `#world`, `#sketchbook` and `#artist` links are preserved alongside the new story, artwork and feedback links. The unused earlier repository images remain available for reference.
+
+## Credits and fonts
+
+Original character and village environment artwork: Kelsey Hozheri. The integrated village-centre scene is the chosen Homeward composition developed from those studies.
+
+Google Fonts supplies DM Sans, DM Serif Display and Space Grotesk when online. Local system fonts are used when that service is unavailable. The palette is defined near the top of `StyleSheet1.css`.
+
+## Verification
+
+- JavaScript syntax checked with `node --check script.js`.
+- HTML IDs, section links, local file paths and form labels checked.
+- Desktop and phone layouts reviewed.
+- Required-field rejection, feedback preview, artwork opening, Escape dismissal and focus return checked in a browser.
+- Legacy entry-page redirects checked.
