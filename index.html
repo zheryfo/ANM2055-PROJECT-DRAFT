@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4e4bd">
-    <meta name="description" content="Meet Charwe, an original 2D character by Kelsey Hozheri. Explore her story, Zimbabwe savannah world and character development artwork.">
+    <meta name="theme-color" content="#f7eedb">
+    <meta name="description" content="Meet Charwe in her sunset village. Explore her story, original artwork and a demo character-feedback form. Created by Kelsey Hozheri.">
     <title>
-      Charwe | Golden Hour — Kelsey Hozheri
+      Charwe | Homeward — Village Centre
     </title>
     <link rel="stylesheet" href="StyleSheet1.css">
     <script src="script.js" defer>
@@ -16,201 +16,315 @@
     <a class="skip" href="#main">
       Skip to content
     </a>
-    <header>
-      <a class="brand" href="index.html" aria-label="Charwe home">
+    <header class="site-header">
+      <a class="brand" href="#main" aria-label="Charwe home">
         <span class="brand-mark" aria-hidden="true">
-          ✳
+          <i>
+          </i>
+          <i>
+          </i>
+          <i>
+          </i>
         </span>
-        <span>
+        <span class="brand-name">
           CHARWE
-          <span class="brand-sub">
-            A WORLD BY KELSEY HOZHERI
-          </span>
+        </span>
+        <span class="brand-credit">
+          A WORLD BY KELSEY HOZHERI
         </span>
       </a>
-      <nav class="site-nav" aria-label="Page sections">
-        <a href="#character">
-          Character
+      <nav aria-label="Page navigation">
+        <a href="#story">
+          Her story
         </a>
-        <a href="#world">
-          Her world
+        <a href="#artwork">
+          The artwork
         </a>
-        <a href="#sketchbook">
-          Sketchbook
-        </a>
-        <a class="nav-about" href="#artist">
-          The artist
+        <a class="nav-feedback" href="#feedback">
+          Share your thoughts
         </a>
       </nav>
     </header>
     <main id="main">
-      <section class="hero cinematic">
+      <section class="hero" id="world" aria-labelledby="hero-heading">
+        <div class="hero-art">
+          <img src="images/charwe-village-centre.png" alt="Charwe standing in the centre of a sunset village courtyard, surrounded by terracotta huts, green trees and distant hills." width="1942" height="809" fetchpriority="high">
+        </div>
+        <div class="hero-shade" aria-hidden="true">
+        </div>
         <div class="hero-copy">
           <span class="eyebrow">
-            An original 2D character · Zimbabwe
+            A curious heart. A place to belong.
           </span>
-          <h1>
+          <h1 id="hero-heading">
+            Every adventure
+            <br>
+            begins
+            <em>
+              at home.
+            </em>
+          </h1>
+          <p>
+            Meet Charwe. A curious soul, a courageous heart, and a world that’s hers to discover.
+          </p>
+          <a class="btn gold" href="#story">
+            Step into her story
+          </a>
+        </div>
+        <a class="scene-view" href="images/charwe-village-centre.png" data-view="scene">
+          <span class="view-icon" aria-hidden="true">
+          </span>
+          View full illustration
+        </a>
+        <span class="scene-caption">
+          Charwe · Her world, in golden light
+        </span>
+      </section>
+      <div class="theme-strip">
+        <span>
+          Curiosity
+        </span>
+        <i aria-hidden="true">
+          ·
+        </i>
+        <span>
+          Courage
+        </span>
+        <i aria-hidden="true">
+          ·
+        </i>
+        <span>
+          Friendship
+        </span>
+        <i aria-hidden="true">
+          ·
+        </i>
+        <span>
+          Finding her own way
+        </span>
+      </div>
+      <section class="feedback-section" id="feedback" aria-labelledby="feedback-heading">
+        <div class="feedback-copy">
+          <span class="eyebrow">
+            Help shape her next chapter
+          </span>
+          <h2 id="feedback-heading">
+            Every voice
+            <br>
+            adds something.
+          </h2>
+          <span class="gold-line" aria-hidden="true">
+          </span>
+          <p>
+            A detail you love. A feeling she leaves you with. An idea for her world.
+          </p>
+          <span class="feedback-scene">
+            CURIOSITY · COURAGE · FRIENDSHIP
+          </span>
+        </div>
+        <form class="feedback-form" aria-describedby="centre-notice">
+          <div class="form-heading">
+            <span class="eyebrow">
+              A little feedback goes a long way
+            </span>
+            <h3>
+              What do you think of Charwe?
+            </h3>
+          </div>
+          <div class="field-pair">
+            <div class="field">
+              <label for="centre-name">
+                Your name
+                <span>
+                  (optional)
+                </span>
+              </label>
+              <input id="centre-name" name="name" maxlength="60" autocomplete="given-name" placeholder="What should we call you?">
+            </div>
+            <div class="field">
+              <label for="centre-detail">
+                What stood out?
+              </label>
+              <select id="centre-detail" name="detail" required>
+                <option value="">
+                  Choose a detail
+                </option>
+                <option>
+                  Charwe’s character design
+                </option>
+                <option>
+                  Her place in the village
+                </option>
+                <option>
+                  The village environment
+                </option>
+                <option>
+                  The colours and atmosphere
+                </option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="rating-field">
+            <legend>
+              How would you rate this character scene?
+            </legend>
+            <div class="rating-options">
+              <label>
+                <input type="radio" name="rating" value="1" required>
+                <span>
+                  1
+                </span>
+                <span class="sr-only">
+                  out of 5 — Needs work
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="rating" value="2" required>
+                <span>
+                  2
+                </span>
+                <span class="sr-only">
+                  out of 5 — Fair
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="rating" value="3" required>
+                <span>
+                  3
+                </span>
+                <span class="sr-only">
+                  out of 5 — Good
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="rating" value="4" required>
+                <span>
+                  4
+                </span>
+                <span class="sr-only">
+                  out of 5 — Very good
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="rating" value="5" required>
+                <span>
+                  5
+                </span>
+                <span class="sr-only">
+                  out of 5 — Wonderful
+                </span>
+              </label>
+            </div>
+            <div class="rating-scale">
+              <span>
+                Needs work
+              </span>
+              <span>
+                Wonderful
+              </span>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="centre-thoughts">
+              Your thoughts
+            </label>
+            <textarea id="centre-thoughts" name="thoughts" rows="3" required minlength="10" maxlength="800" placeholder="What do you like, or what would you change?">
+            </textarea>
+            <span class="field-help">
+              Share at least 10 characters of feedback.
+            </span>
+          </div>
+          <div class="form-bottom">
+            <button class="btn forest form-submit" type="submit" disabled>
+              Preview my feedback
+            </button>
+            <p id="centre-notice" class="demo-notice">
+              Demo only · Your feedback is not sent or saved.
+            </p>
+          </div>
+          <noscript>
+            <p>
+              Enable JavaScript to preview your feedback.
+            </p>
+          </noscript>
+          <div class="feedback-preview" role="status" aria-live="polite" hidden>
+            <h4>
+              Your feedback preview
+            </h4>
+            <p class="preview-meta">
+            </p>
+            <blockquote class="preview-message">
+            </blockquote>
+            <p class="preview-footnote">
+              Nothing has been sent. Edit your answers to preview again.
+            </p>
+          </div>
+        </form>
+      </section>
+      <section class="story-section" id="story" aria-labelledby="story-heading">
+        <span class="anchor-alias" id="character" aria-hidden="true">
+        </span>
+        <div class="story-heading">
+          <span class="eyebrow">
+            Meet the heart of the story
+          </span>
+          <h2 id="story-heading">
             Small footsteps.
             <br>
             <em>
               Endless horizons.
             </em>
-          </h1>
-          <p>
-            Meet Charwe. Big eyes, a brave heart,
-            <br>
-            and a whole world waiting to be discovered.
-          </p>
-          <a class="btn dark" href="#character">
-            Step into her world
-          </a>
-          <div class="hero-note">
-            <span class="mini-sun" aria-hidden="true">
-              ☀
-            </span>
-            A story of curiosity, courage
-            &
-            connection
-          </div>
-        </div>
-        <div class="sun" aria-hidden="true">
-        </div>
-        <div class="landscape " aria-hidden="true">
-          <svg viewBox="0 0 1400 550" preserveAspectRatio="xMidYMax slice">
-            <defs>
-              <g id="hero-acacia">
-                <path d="M0 0 7-126 29-161 17-167 1-140-25-172-34-165-8-126-10 0Z"/>
-                <path d="M-112-171C-123-191-91-207-68-198-67-224-22-231-4-215 15-239 50-218 53-209 79-221 111-205 107-191 143-174 108-159 74-166 45-154 7-168-31-160-52-170-96-160Z"/>
-              </g>
-              <g id="hero-baobab">
-                <path d="M-32 0C-16-81-20-120-13-146L-39-186-50-225-41-227-25-193-7-181-2-238 9-241 15-184 39-200 57-232 68-226 53-187 22-157C32-102 19-67 42 0Z"/>
-                <ellipse cx="-42" cy="-233" rx="45" ry="15"/>
-                <ellipse cx="14" cy="-246" rx="49" ry="17"/>
-                <ellipse cx="66" cy="-235" rx="39" ry="13"/>
-              </g>
-            </defs>
-            <path class="hills far" d="M0 350Q170 300 340 340T680 320T1050 339T1400 303V550H0Z"/>
-            <path class="hills near" d="M0 415Q170 354 378 398T800 373T1100 398T1400 359V550H0Z"/>
-            <g class="trees">
-              <use href="#hero-baobab" transform="translate(110 425) scale(1.25)"/>
-              <use href="#hero-acacia" transform="translate(1190 410) scale(1.15)"/>
-              <use href="#hero-acacia" transform="translate(920 400) scale(.4)"/>
-              <use href="#hero-acacia" transform="translate(370 411) scale(.33)"/>
-            </g>
-            <path class="ground" d="M0 469Q300 427 590 470T1100 456T1400 448V550H0Z"/>
-            <g class="grasses" fill="none" stroke="currentColor" stroke-width="3">
-              <path d="M40 550 20 462M40 550 58 479M58 550 78 456M89 550 95 482M1300 550 1272 466M1300 550 1314 459M1330 550 1355 488M1370 550 1374 461"/>
-            </g>
-          </svg>
-        </div>
-        <div class="character colour ">
-          <img src="images/charwe-character-sheet.png" alt="Charwe, illustrated in a yellow outfit with red geometric details and a beaded necklace" draggable="false" width="2480" height="3508">
-        </div>
-        <span class="vertical-note">
-          THE SAVANNAH STORIES / CHARWE
-        </span>
-        <a class="scroll-cue" href="#character">
-          Discover her story
-        </a>
-      </section>
-      <section class="character-section" id="character" aria-labelledby="character-heading">
-        <div class="profile-copy">
-          <span class="eyebrow">
-            Meet the character
-          </span>
-          <h2 id="character-heading">
-            A little curiosity.
-            <br>
-            A world of possibility.
           </h2>
+        </div>
+        <div class="story-copy">
           <p>
-            A young girl with a passion for adventure and a heart full of curiosity. A story of friendship, courage, and finding her own way.
+            Charwe is a young girl with a passion for adventure and a heart full of curiosity. Her journey explores friendship, courage, and self-discovery.
           </p>
-          <div class="traits">
-            <span>
-              Curious by nature
-            </span>
-            <span>
-              Courage in her heart
-            </span>
-            <span>
-              Always discovering
-            </span>
-          </div>
-        </div>
-        <div class="portrait-card">
-          <div class="character colour ">
-            <img src="images/charwe-character-sheet.png" alt="Charwe, illustrated in a yellow outfit with red geometric details and a beaded necklace" draggable="false" width="2480" height="3508">
-          </div>
-          <span>
-            CHARWE / CHARACTER STUDY
-          </span>
-        </div>
-      </section>
-      <section class="world" id="world" aria-labelledby="world-heading">
-        <span class="eyebrow">
-          Rooted in a beautiful place
-        </span>
-        <h2 id="world-heading">
-          Where the earth
-          <br>
-          meets the golden sky.
-        </h2>
-        <p>
-          Warm earth. Wide skies. Grasslands that seem to go on forever. Zimbabwe’s savannah sets the scene for Charwe’s animated world.
-        </p>
-        <div class="landscape " aria-hidden="true">
-          <svg viewBox="0 0 1400 550" preserveAspectRatio="xMidYMax slice">
-            <defs>
-              <g id="world-acacia">
-                <path d="M0 0 7-126 29-161 17-167 1-140-25-172-34-165-8-126-10 0Z"/>
-                <path d="M-112-171C-123-191-91-207-68-198-67-224-22-231-4-215 15-239 50-218 53-209 79-221 111-205 107-191 143-174 108-159 74-166 45-154 7-168-31-160-52-170-96-160Z"/>
-              </g>
-              <g id="world-baobab">
-                <path d="M-32 0C-16-81-20-120-13-146L-39-186-50-225-41-227-25-193-7-181-2-238 9-241 15-184 39-200 57-232 68-226 53-187 22-157C32-102 19-67 42 0Z"/>
-                <ellipse cx="-42" cy="-233" rx="45" ry="15"/>
-                <ellipse cx="14" cy="-246" rx="49" ry="17"/>
-                <ellipse cx="66" cy="-235" rx="39" ry="13"/>
-              </g>
-            </defs>
-            <path class="hills far" d="M0 350Q170 300 340 340T680 320T1050 339T1400 303V550H0Z"/>
-            <path class="hills near" d="M0 415Q170 354 378 398T800 373T1100 398T1400 359V550H0Z"/>
-            <g class="trees">
-              <use href="#world-baobab" transform="translate(110 425) scale(1.25)"/>
-              <use href="#world-acacia" transform="translate(1190 410) scale(1.15)"/>
-              <use href="#world-acacia" transform="translate(920 400) scale(.4)"/>
-              <use href="#world-acacia" transform="translate(370 411) scale(.33)"/>
-            </g>
-            <path class="ground" d="M0 469Q300 427 590 470T1100 456T1400 448V550H0Z"/>
-            <g class="grasses" fill="none" stroke="currentColor" stroke-width="3">
-              <path d="M40 550 20 462M40 550 58 479M58 550 78 456M89 550 95 482M1300 550 1272 466M1300 550 1314 459M1330 550 1355 488M1370 550 1374 461"/>
-            </g>
-          </svg>
-        </div>
-      </section>
-      <section class="sketchbook" id="sketchbook" aria-labelledby="sketchbook-heading">
-        <div>
-          <span class="eyebrow">
-            From pencil to personality
-          </span>
-          <h2 id="sketchbook-heading">
-            Inside the sketchbook.
-          </h2>
           <p>
-            A first line, an expression, a splash of colour. Explore the original character development sheet.
+            Charwe stands on the central village path, framed by thatched homes and the golden sunset. The village is more than a backdrop: it gives her a place to belong and a world to discover.
           </p>
-          <a class="btn" href="images/charwe-character-sheet.png" data-art>
-            Open the original artwork
+          <a class="text-link" href="#artwork">
+            Explore her original artwork
           </a>
         </div>
-        <a class="sheet-preview" href="images/charwe-character-sheet.png" data-art aria-label="Open full character development sheet">
-          <img src="images/charwe-character-sheet.png" alt="Preview of the original character drawings" width="2480" height="3508">
-          <span>
-            Character development · View full sheet
-          </span>
-        </a>
       </section>
-      <section class="artist" id="artist" aria-labelledby="artist-heading">
+      <section class="artwork-section" id="artwork" aria-labelledby="artwork-heading">
+        <span class="anchor-alias" id="sketchbook" aria-hidden="true">
+        </span>
+        <div class="artwork-heading">
+          <span class="eyebrow">
+            From an idea to a little world
+          </span>
+          <h2 id="artwork-heading">
+            Every line
+            <br>
+            has a story.
+          </h2>
+          <p>
+            Character and environment artwork by Kelsey Hozheri. Explore the original studies behind Charwe’s Homeward village scene.
+          </p>
+          <a class="text-link" href="images/charwe-village-centre.png" data-view="scene">
+            Open this village scene
+          </a>
+        </div>
+        <div class="artwork-studies">
+          <a class="village-study" href="images/village-original.jpg" data-view="village">
+            <img src="images/village-original.jpg" alt="Original village environment study by Kelsey Hozheri" width="916" height="507" loading="lazy">
+            <span>
+              The original village environment
+            </span>
+          </a>
+          <a class="character-study" href="images/charwe-character-sheet.png" data-view="character">
+            <div class="sheet-frame">
+              <img src="images/charwe-character-sheet.png" alt="Original Charwe character development sheet with colour, line and facial studies" width="2480" height="3508" loading="lazy">
+            </div>
+            <span>
+              The original character sheet
+            </span>
+          </a>
+        </div>
+      </section>
+      <section class="artist-section" id="artist" aria-labelledby="artist-heading">
         <span class="eyebrow">
           Behind the character
         </span>
@@ -220,7 +334,7 @@
           with a curious mind.
         </h2>
         <p>
-          Charwe is an original 2D character created by Kelsey Hozheri. This profile introduces her world and the drawing process behind her design.
+          Charwe is an original 2D character created by Kelsey Hozheri. Her character and village environment studies are the starting point for this Homeward scene.
         </p>
         <span class="artist-sign">
           Kelsey Hozheri
@@ -228,26 +342,29 @@
       </section>
     </main>
     <footer>
+      <span class="footer-brand">
+        CHARWE
+      </span>
       <p>
         Every frame has a story. Every story deserves a voice.
       </p>
       <span>
-        © 2026 Kelsey Hozheri · ANM2055
+        © 2026 Kelsey Hozheri
       </span>
       <a href="#main">
         Back to top
       </a>
     </footer>
-    <dialog id="art-dialog" aria-labelledby="art-dialog-title">
+    <dialog id="art-dialog" aria-labelledby="art-title">
       <div class="dialog-head">
-        <h2 id="art-dialog-title">
-          Original character development sheet
+        <h2 id="art-title">
+          Original artwork
         </h2>
-        <button type="button" id="close-artwork" autofocus>
+        <button type="button" data-close autofocus>
           Close artwork ×
         </button>
       </div>
-      <img src="images/charwe-character-sheet.png" width="2480" height="3508" alt="Kelsey Hozheri’s original character sheet showing a line drawing, colour design and facial construction studies.">
+      <img id="full-art" alt="Artwork from Charwe’s world">
     </dialog>
   </body>
 </html>
