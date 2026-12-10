@@ -442,6 +442,13 @@ em {
   color:#69715a
 }
 
+.follow-up-field {
+  padding:16px 18px;
+  border-left:3px solid #b49b5b;
+  border-radius:0 5px 5px 0;
+  background:#f3e8cd;
+}
+
 input,select,textarea {
   font-size:1rem;
   color:#24402d;
@@ -589,7 +596,20 @@ textarea {
   line-height:1.7
 }
 
-.preview-message {
+.preview-detail {
+  margin-top:16px;
+  padding:14px 0;
+  border-top:1px solid #a6b28e;
+  border-bottom:1px solid #a6b28e;
+}
+
+.preview-detail-question {
+  font-size:.875rem;
+  font-weight:600;
+  line-height:1.7;
+}
+
+.preview-message,.preview-detail-answer {
   margin-top:14px;
   white-space:pre-wrap;
   overflow-wrap:anywhere;
@@ -1606,4 +1626,3 @@ dialog::backdrop {
   }
 
 }
-
