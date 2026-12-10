@@ -143,26 +143,36 @@
             </div>
             <div class="field">
               <label for="centre-detail">
-                What stood out?(share more feedback on the <b> "your thoughts"</b> section below)
+                What stood out?
               </label>
-              <select id="centre-detail" name="detail" required>
+              <select id="centre-detail" name="detail" aria-controls="centre-follow-up" required>
                 <option value="">
                   Choose a detail
                 </option>
-                <option>
+                <option value="character-design">
                   Charwe’s character design
                 </option>
-                <option>
+                <option value="village-placement">
                   Her place in the village
                 </option>
-                <option>
+                <option value="village-environment">
                   The village environment
                 </option>
-                <option>
+                <option value="colours-atmosphere">
                   The colours and atmosphere
                 </option>
               </select>
             </div>
+          </div>
+          <p class="sr-only" id="centre-question-status" role="status" aria-live="polite"></p>
+          <div class="field follow-up-field" id="centre-follow-up" hidden>
+            <label id="centre-follow-up-question" for="centre-explanation">
+              Tell us more about your choice (optional)
+            </label>
+            <textarea id="centre-explanation" name="detailExplanation" rows="3" maxlength="800" aria-describedby="centre-follow-up-help" disabled></textarea>
+            <span class="field-help" id="centre-follow-up-help">
+              You can add up to 800 characters about your selection.
+            </span>
           </div>
           <fieldset class="rating-field">
             <legend>
@@ -253,6 +263,10 @@
             </h4>
             <p class="preview-meta">
             </p>
+            <div class="preview-detail" hidden>
+              <p class="preview-detail-question"></p>
+              <blockquote class="preview-detail-answer"></blockquote>
+            </div>
             <blockquote class="preview-message">
             </blockquote>
             <p class="preview-footnote">
