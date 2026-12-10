@@ -29,6 +29,17 @@ The hero uses the village-centre composition from the approved Homeward demo. It
 
 The form has an optional name, a required favourite detail, a required rating from 1 to 5, and written feedback between 10 and 800 characters. It rejects blank or whitespace-only feedback and shows a preview of the visitor’s answers. **This is a demo: nothing is sent or saved.** JavaScript is required for previews; without it, the button stays disabled and a note explains why. Visitor text is displayed using `textContent`, never interpreted as HTML.
 
+Choosing a detail reveals an optional follow-up question and answer box:
+
+| Selected detail | Follow-up question |
+| --- | --- |
+| Charwe’s character design | Which detail in Charwe’s appearance caught your eye, and why? |
+| Her place in the village | How does Charwe’s position in the village affect the scene? |
+| The village environment | Which part of the village would you like to explore, and why? |
+| The colours and atmosphere | What mood do the colours and lighting create for you? |
+
+Each answer can contain up to 800 characters and appears under its question in the preview when provided. Switching choices keeps a separate draft for each question until the page is closed or reloaded. Returning to “Choose a detail” hides and disables the answer box. The existing “Your thoughts” field remains available for general feedback. Changing the selection or follow-up answer hides an earlier preview until it is generated again.
+
 ## Artwork viewer and accessibility
 
 Artwork links work as ordinary image links without JavaScript. With dialog support, they open a viewer that supports the close button, Escape, outside-click dismissal, and returning focus to the link that opened it. The page includes labelled form controls, keyboard rating selection, visible focus states, a skip link and reduced-motion support.
