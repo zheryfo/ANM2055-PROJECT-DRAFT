@@ -1,6 +1,6 @@
 # Charwe — Homeward, Village Centre
 
-A character profile website featuring **Charwe**, an original 2D character by **Kelsey Hozheri**, standing directly in her illustrated Zimbabwe village. Built with basic HTML, CSS and JavaScript. No framework, package installation or build step is needed.
+A character profile website featuring **Charwe**, an original 2D character by **Kelsey Hozheri**, standing directly in her illustrated Zimbabwean village. Built with basic HTML, CSS and JavaScript. No framework, package installation or build step is needed.
 
 ## Run the website
 
